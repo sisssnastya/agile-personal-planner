@@ -1,5 +1,1 @@
-[
-  {"title": "Собрать требования", "priority": 1, "status": "done"},
-  {"title": "Спроектировать архитектуру", "priority": 2, "status": "in_progress"},
-  {"title": "Реализовать модули", "priority": 3, "status": "todo"}
-]
+п»ї[{"title": "РЎРѕР±СЂР°С‚СЊ С‚СЂРµР±РѕРІР°РЅРёСЏ", "priority": 1, "status": "done"}, {"title": "РЎРїСЂРѕРµРєС‚РёСЂРѕРІР°С‚СЊ Р°СЂС…РёС‚РµРєС‚СѓСЂСѓ", "priority": 2, "status": "in_progress"}, {"title": "Р РµР°Р»РёР·РѕРІР°С‚СЊ РјРѕРґСѓР»Рё", "priority": 3, "status": "todo"}]
